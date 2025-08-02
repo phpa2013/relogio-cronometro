@@ -1,4 +1,4 @@
-
+https://phpa2013.github.io/relogio-cronometro/
 Este projeto é uma aplicação simples de Relógio em Tempo Real e Cronômetro com milissegundos, desenvolvida com HTML, CSS e JavaScript puro (Vanilla JS).
 🕒 Relógio Digital
 Mostra a hora atual em tempo real (atualização a cada 1 segundo).
