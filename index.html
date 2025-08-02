@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <link rel="stylesheet" href="style.css">
+ <title>Cronômetro</title>
+</head>
+<body>
+ 
+<section class="container">
+
+
+  <h1>relógio</h1>
+
+<div class="btns" id="btnsCta">
+ <button data-action="relogio">Relógio</button>
+ <button data-action="cronometro">Cronômetro</button>
+ </div>
+
+  <div id="relogio" class="content">
+    <div id="displayRelogio" class="font">00 : 00 : 00</div>
+  </div>
+
+  <div id="cronometro" class="content">
+   <div class="displayCronometro" class="font">00 : 00 : 00 : 00</div>
+
+   <div class="btns">
+    <button id="cronometroInicio">iniciar</button>
+    <button id="cronometroPause">pause</button>
+    <button id="cronometroContinuar">continuar</button>
+    <button id="cronometroZerar">zerar</button>
+   </div>
+
+  </div>
+</section>
+
+<script type="module" src="main.js"></script>
+
+</body>
+</html>
